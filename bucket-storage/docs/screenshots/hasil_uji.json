@@ -1,0 +1,122 @@
+[
+  {
+    "uji": "1. Lima bucket wajib tampil",
+    "lulus": true,
+    "detail": "['bucket-administrasi', 'bucket-akademik', 'bucket-arsip', 'bucket-dosen', 'bucket-materi']"
+  },
+  {
+    "uji": "1. Total terpakai ditampilkan",
+    "lulus": true,
+    "detail": "Total terpakai: 239 KB di 5 bucket"
+  },
+  {
+    "uji": "2. Folder bucket-akademik sesuai soal",
+    "lulus": true,
+    "detail": "['Data_Mahasiswa', 'Data_Nilai', 'Kartu_Rencana_Studi', 'Transkrip_Nilai']"
+  },
+  {
+    "uji": "2. Folder bucket-dosen sesuai soal",
+    "lulus": true,
+    "detail": "['Data_Dosen', 'Materi_Pengajaran', 'RPS']"
+  },
+  {
+    "uji": "4. Cari 'nilai' di bucket-akademik: semua hasil mengandung kata kunci",
+    "lulus": true,
+    "detail": "['Data_Nilai', 'Rekap_Nilai_Cloud_Computing.xlsx', 'Transkrip_Nilai', 'Transkrip_Nilai_Andi_Pratama.pdf']"
+  },
+  {
+    "uji": "4. Hasil mencakup file & folder yang cocok",
+    "lulus": true,
+    "detail": "['Data_Nilai', 'Rekap_Nilai_Cloud_Computing.xlsx', 'Transkrip_Nilai', 'Transkrip_Nilai_Andi_Pratama.pdf']"
+  },
+  {
+    "uji": "4. Kata kunci disorot",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "4. Pencarian tidak peka huruf besar/kecil",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "4. Tanpa kecocokan -> pesan kosong",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "4. Cari di semua bucket menemukan bucket-arsip",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "2. Tombol 'Folder baru' membuat folder",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "3. Folder kosong menampilkan pesan",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "3. Upload lewat tombol 'Unggah file'",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "3. Dropzone menyala saat file diseret",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "3. Upload lewat drag and drop",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "3. File tersimpan di folder yang sesuai",
+    "lulus": true,
+    "detail": "['Hasil_Drag_Drop.pdf', 'Rekap_Nilai_Cloud_Computing.xlsx']"
+  },
+  {
+    "uji": "3. Isi file terunduh utuh",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "Hapus file berfungsi",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "Buat bucket baru lewat UI",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "Hapus bucket lewat UI",
+    "lulus": true,
+    "detail": ""
+  },
+  {
+    "uji": "Tidak ada error JavaScript di konsol",
+    "lulus": true,
+    "detail": "[]"
+  },
+  {
+    "uji": "API: path traversal ditolak",
+    "lulus": true,
+    "detail": "status 400"
+  },
+  {
+    "uji": "API: nama bucket ilegal ditolak",
+    "lulus": true,
+    "detail": "status 400"
+  },
+  {
+    "uji": "API: bucket tanpa nama ditolak",
+    "lulus": true,
+    "detail": "status 400"
+  }
+]
